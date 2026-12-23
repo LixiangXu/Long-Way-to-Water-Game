@@ -8,6 +8,7 @@ A cozy fishing road trip across America, made with Godot 4.
 
 ## The game
 
+- 📖 Follow a gentle cartoon story about a programmer who leaves work behind to go fishing
 - 🚐 Ride a self-driving RV between 20 real US lakes, rivers and coasts
 - 🎣 Cast, wait for the bite, set the hook and fight the fish on a rod that really bends
 - 🎓 Learn on your first catch, with a guide that shows every step
