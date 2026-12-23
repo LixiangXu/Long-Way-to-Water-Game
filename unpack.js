@@ -84,7 +84,25 @@ if (!IN_WORKER) {
 		worker.postMessage(new URL(`${file}.packed`, document.baseURI).href);
 	});
 
+	// The parts of places. GitHub zips them and the browser unzips them, but the
+	// headers still describe the zipped file: Godot would unzip once more and
+	// stop at the zipped length. So hand over the bytes with honest headers.
+	const wholePart = async (what, options) => {
+		const response = await plainFetch(what, options);
+		if (!response.ok) {
+			return response;
+		}
+		const bytes = await response.arrayBuffer();
+		return new Response(bytes, { status: 200, headers: {
+			'Content-Type': 'application/octet-stream',
+			'Content-Length': String(bytes.byteLength),
+		} });
+	};
+
 	window.fetch = (what, options) => {
+		if (typeof what === 'string' && /\/parts\/\w+\.pck(\?|$)/.test(what)) {
+			return wholePart(what, options);
+		}
 		const type = typeof what === 'string' && /^index\.(wasm|pck)$/.test(what) ? TYPES[what.split('.')[1]] : null;
 		if (type === null) {
 			return plainFetch(what, options);
