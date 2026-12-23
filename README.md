@@ -8,20 +8,11 @@ A cozy fishing road trip across America, made with Godot 4.
 
 ## The game
 
-- 📖 Follow a gentle cartoon story about a programmer who leaves work behind to go fishing
-- 🚐 Ride a self-driving RV between 20 real US lakes, rivers and coasts
-- 🎣 Cast, wait for the bite, set the hook and fight the fish on a rod that really bends
-- 🎓 Learn on your first catch, with a guide that shows every step
-- 🐟 Catch 53 real kinds of fish, each with its own season, weather, bait and depth
-- 🌦️ Watch the hour, the weather and the seasons change the light, the land and what bites
-- 🧣 Change clothes with the weather, from straw hat to parka
-- 🗺️ Follow rare fish runs on a 3D map of the country
-- 🗽 Stop at real landmarks and bring home magnets, tags and stickers
-- 🍽️ Learn local dishes in restaurants along the way
-- 🔥 Make camp, light a fire and cook your catch from 26 real recipes
-- 🐠 Keep some of your fish in the RV's aquarium
-- 🎨 Paint the RV and decorate it inside and out
-- 🧭 Find new gear by exploring: there is no money in the game
+- 🚐 Road trip across America in a self-driving RV, and fish 20 real lakes, rivers and coasts for 53 real species
+- 🏕️ Live the slow life: camp by the water, cook your catch, eat in small towns and make the RV your home
+- 🌦️ Watch day and night, weather and seasons change the light, the land and what bites
+- 🧲 Collect fish for your aquarium, recipes, postcards, and magnets and stickers from landmarks
+- ☕ Rest: a cozy golden-hour world and a gentle cartoon story, with no money and no hurry
 
 ## Good to know
 
